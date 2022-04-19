@@ -3,9 +3,9 @@
 First go to 8thwall.com and make yourself an account. Done ? Lets create a new project and I will guide you what files you need.
 
 ## 8thWall project consists of 3 directories
---> APP
---> FILES
---> ASSETS
+* --> APP
+* --> FILES
+* --> ASSETS
 
 ### You will need to transfer(copy+paste) `head.html, app.js and body.html` from this repo to the APP directory on your 8thWall project
 
